@@ -32,4 +32,8 @@ HTTP/분석 API·로그인·자동 저장을 사용하지 않는다. 학생이 �
 
 ## 배포
 
-저장소: https://github.com/tpwjdo3o-math/stat-zip (Public). 사용자가 저장소명과 Public 생성 및 GitHub Pages 배포를 승인했다. 기본 브랜치 main의 루트 정적 파일을 Pages에 게시한다. 최종 게시 상태는 배포 완료 후 아래에 기록한다.
+저장소: https://github.com/tpwjdo3o-math/stat-zip (Public). 사용자가 저장소명과 Public 생성 및 GitHub Pages 배포를 승인했다. 기본 브랜치 main의 루트 정적 파일을 Pages에 게시한다.
+
+최종 접속: https://tpwjdo3o-math.github.io/stat-zip/
+
+실제 공개 HTTPS 주소를 Chrome으로 직접 열어 HTTP 200, 예시 평균24.4, 다각형 전환, 고해상도 PNG 다운로드, 390px 모바일 가로 넘침 없음, Footer, pageerror0을 확인했다. 라우팅 모의가 아닌 실제 GitHub Pages 파일을 사용했다. 해당 시나리오의 모든 요청은 같은 사이트의 정적 파일 또는 로컬 blob이었으며 외부 분석·자료 전송 요청은 없었다. 자세한 결과는 `verification/live-results.json`. 앱 소스 보완 커밋: `97cd191`. 브라우저 검증 코드는 `tests/live.mjs`이며 네트워크 연결이 필요하다.

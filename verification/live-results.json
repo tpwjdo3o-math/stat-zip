@@ -1,0 +1,25 @@
+{
+  "url": "https://tpwjdo3o-math.github.io/stat-zip/",
+  "status": 200,
+  "results": [
+    "실제 GitHub Pages 진입 200",
+    "배포 예시 자료 평균24.4",
+    "도수분포다각형 전환",
+    "배포 페이지 고해상도 PNG 다운로드",
+    "모바일390px 가로 넘침 없음",
+    "제작자 표기",
+    "pageerror 0",
+    "외부 도메인 요청 없음"
+  ],
+  "errors": [],
+  "requests": [
+    "https://tpwjdo3o-math.github.io/stat-zip/",
+    "https://tpwjdo3o-math.github.io/stat-zip/style.css",
+    "https://tpwjdo3o-math.github.io/stat-zip/vendor/xlsx.full.min.js",
+    "https://tpwjdo3o-math.github.io/stat-zip/app.js",
+    "https://tpwjdo3o-math.github.io/stat-zip/math.js",
+    "https://tpwjdo3o-math.github.io/stat-zip/render.js",
+    "https://tpwjdo3o-math.github.io/stat-zip/export.js",
+    "blob:https://tpwjdo3o-math.github.io/5b4d715c-dcf1-4d93-9d2a-be44ea64f699"
+  ]
+}
