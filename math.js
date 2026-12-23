@@ -8,6 +8,7 @@ export function summary(a){if(!a.length)return {n:0,mean:null,median:null,modes:
 export function autoClasses(a){if(!a.length)return {start:0,width:10};const lo=Math.min(...a),hi=Math.max(...a);let raw=(hi-lo)/Math.max(1,Math.ceil(Math.log2(a.length)+1));if(!raw)raw=Math.max(Math.abs(lo)/10,1);const p=10**Math.floor(Math.log10(raw)),w=Math.max(1e-6,[1,2,5,10].find(x=>x*p>=raw)*p);return {start:Math.round(Math.floor(lo/w)*w*SCALE)/SCALE,width:Math.round(w*SCALE)/SCALE};}
 export function classes(groups,start,width){
  if(!Number.isFinite(start)||Math.abs(start)>1e9||!Number.isFinite(width)||width<1e-6||width>2e9)throw Error('계급 시작값과 크기를 확인하세요. 크기는 0.000001~20억입니다.');
+ if(start!==Number(start.toFixed(6))||width!==Number(width.toFixed(6)))throw Error('계급 시작값과 크기는 소수 여섯째 자리까지 입력하세요.');
  const si=Math.round(start*SCALE),wi=Math.round(width*SCALE),all=groups.flat();if(!all.length)return [];
  if(all.some(x=>Math.round(x*SCALE)<si))throw Error('시작값이 최솟값보다 큽니다. 모든 자료를 포함하도록 시작값을 낮추세요.');
  const count=Math.floor((Math.max(...all.map(x=>Math.round(x*SCALE)))-si)/wi)+1;if(count>60)throw Error('계급은 최대 60개입니다. 계급의 크기를 키우거나 시작값을 조정하세요.');
